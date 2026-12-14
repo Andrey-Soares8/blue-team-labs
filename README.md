@@ -34,7 +34,7 @@ Os writeups dos Sherlocks ficam no repositório [HackTheBox](https://github.com/
 
 ## Estrutura dos writeups
 
-Objetivo → Contexto do lab → Vulnerabilidade → Metodologia → Enumeração → Exploração → Payloads e comandos → Resultado → Evidências → Lições aprendidas → Mitigação → Notas finais
+Resumo executivo → Triagem → Análise → Linha do tempo → IOCs → MITRE ATT&CK → Escalação e resposta → Lições aprendidas → Mitigação
 
 ## Ferramentas
 
