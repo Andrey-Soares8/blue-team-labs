@@ -1,4 +1,4 @@
-# Writeup: Home Lab SOC — Detecção de Brute Force com Wazuh + Sysmon
+# Writeup: Home Lab SOC com Wazuh + Sysmon (detecção de brute force)
 
 22/12/2026 · Andrey
 
@@ -71,7 +71,7 @@ Investiguei os alertas no **Threat Hunting** do Wazuh. Filtros que usei:
 
 Campos do evento que dão o veredito: `targetUserName` (alvo), `ipAddress` (origem), `logonType` (como), `subStatus` (por que falhou), `image` e `targetFilename` (quem gravou o quê).
 
-## Investigação — Fase 1: brute force local
+## Investigação da Fase 1: brute force local
 
 Gerei 6 tentativas de logon com senha errada contra a conta inexistente `hacker`, pelo PowerShell da própria VM:
 
@@ -116,7 +116,7 @@ Figura 5: busca por 4624, sem resultados.
 
 > **Conclusão da Fase 1:** 6 tentativas de brute force contra `hacker`, todas falhas, sem comprometimento. Severidade baixa, ruído ou recon. Ticket encerrado sem ação de resposta.
 
-## Investigação — Fase 2: brute force de rede (do Kali)
+## Investigação da Fase 2: brute force de rede (do Kali)
 
 Diferente da Fase 1, aqui o ataque veio de outra máquina (`192.168.56.103`, o Kali), com autenticação de rede sobre SMB. Isso torna o cenário realista: o atacante é remoto.
 
@@ -171,7 +171,7 @@ Figura 10: detalhe do 4624, com a origem e o pacote NTLM.
 
 > **Conclusão da Fase 2:** brute force de rede contra `teste`, de `192.168.56.103`, com comprometimento confirmado (4625 seguidos de 4624 da mesma conta e origem). Incidente real: escalar para resposta, isolar o host, resetar a credencial e investigar ações pós-logon.
 
-## Investigação — Fase 3: triagem dos alertas críticos (regra 92213)
+## Investigação da Fase 3: triagem dos alertas críticos (regra 92213)
 
 O exercício mais parecido com o dia a dia de um SOC L1: diante de 2.368 alertas, qual é crítico de verdade?
 
