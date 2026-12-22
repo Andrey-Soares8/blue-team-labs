@@ -23,18 +23,16 @@ Todos os labs são de plataformas de treino (CyberDefenders, Hack The Box Sherlo
 
 ## Hack The Box Sherlocks
 
-Os writeups dos Sherlocks ficam no repositório [HackTheBox](https://github.com/Andrey-Soares8/HackTheBox/tree/main/Sherlocks).
-
 | Sherlock | Tema | Writeup |
 |---|---|---|
-| Baggage | Shellbags / Registry Forensics | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/1.Baggage.md) |
-| PCAP_Analysis | Network Forensics / Wireshark | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/2.PCAP_Analysis.md) |
-| Remote_Access_Regret | Chrome History / AnyDesk Forensics | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/3.Remote_Access_Regret.md) |
-| Shellshock_Attack | Network Forensics / CVE-2014-6271 | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/4.Shellshock_Attack.md) |
-| Learn_Sigma | Detection Engineering / Sigma | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/5.Learn_Sigma.md) |
-| Noxious | LLMNR Poisoning / NTLMv2 | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/6.Noxious.md) |
-| Campfire-1 | Kerberoasting / AD | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/7.Campfire-1.md) |
-| Unit42 | Sysmon / Malware DFIR | [📄 Ver writeup](https://github.com/Andrey-Soares8/HackTheBox/blob/main/Sherlocks/8.Unit42.md) |
+| Baggage | Shellbags / Registry Forensics | [📄 Ver writeup](HTB-Sherlocks/1.Baggage.md) |
+| PCAP_Analysis | Network Forensics / Wireshark | [📄 Ver writeup](HTB-Sherlocks/2.PCAP_Analysis.md) |
+| Remote_Access_Regret | Chrome History / AnyDesk Forensics | [📄 Ver writeup](HTB-Sherlocks/3.Remote_Access_Regret.md) |
+| Shellshock_Attack | Network Forensics / CVE-2014-6271 | [📄 Ver writeup](HTB-Sherlocks/4.Shellshock_Attack.md) |
+| Learn_Sigma | Detection Engineering / Sigma | [📄 Ver writeup](HTB-Sherlocks/5.Learn_Sigma.md) |
+| Noxious | LLMNR Poisoning / NTLMv2 | [📄 Ver writeup](HTB-Sherlocks/6.Noxious.md) |
+| Campfire-1 | Kerberoasting / AD | [📄 Ver writeup](HTB-Sherlocks/7.Campfire-1.md) |
+| Unit42 | Sysmon / Malware DFIR | [📄 Ver writeup](HTB-Sherlocks/8.Unit42.md) |
 
 ---
 
@@ -45,8 +43,18 @@ blue-team-labs/
 ├── Home-Lab/
 │   ├── 1.Wazuh_Brute_Force.md
 │   └── images/
-└── CyberDefenders/
-    ├── 1.Web_Investigation.md
+├── CyberDefenders/
+│   ├── 1.Web_Investigation.md
+│   └── images/
+└── HTB-Sherlocks/
+    ├── 1.Baggage.md
+    ├── 2.PCAP_Analysis.md
+    ├── 3.Remote_Access_Regret.md
+    ├── 4.Shellshock_Attack.md
+    ├── 5.Learn_Sigma.md
+    ├── 6.Noxious.md
+    ├── 7.Campfire-1.md
+    ├── 8.Unit42.md
     └── images/
 ```
 
