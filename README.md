@@ -9,6 +9,12 @@ Todos os labs são de plataformas de treino (CyberDefenders, Hack The Box Sherlo
 
 ---
 
+## Home Lab (projeto próprio)
+
+| Lab | Tema | Writeup |
+|---|---|---|
+| Wazuh + Sysmon: detecção de brute force | SIEM / Blue Team / Sysmon (EventID 4625, 4624, 92213) | [Ver writeup](home-lab/wazuh-bruteforce/README.md) |
+
 ## CyberDefenders
 
 | Lab | Dificuldade | Tema | Writeup |
