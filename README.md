@@ -15,6 +15,7 @@ Todos os labs são de plataformas de treino (CyberDefenders, Hack The Box Sherlo
 |---|---|---|
 | Wazuh_Brute_Force | SIEM / Wazuh + Sysmon / Triagem de alertas | [📄 Ver writeup](Home-Lab/1.Wazuh_Brute_Force.md) |
 | Wazuh_Regra_60204 | SIEM / Correlação de falhas de logon | [📄 Ver writeup](Home-Lab/2.Wazuh_Regra_60204.md) |
+| Wazuh_Regra_Falhas_e_Sucesso | SIEM / Regra de correlação própria | [📄 Ver writeup](Home-Lab/3.Wazuh_Regra_Falhas_e_Sucesso.md) |
 
 ## CyberDefenders
 
@@ -44,6 +45,7 @@ blue-team-labs/
 ├── Home-Lab/
 │   ├── 1.Wazuh_Brute_Force.md
 │   ├── 2.Wazuh_Regra_60204.md
+│   ├── 3.Wazuh_Regra_Falhas_e_Sucesso.md
 │   └── images/
 ├── CyberDefenders/
 │   ├── 1.Web_Investigation.md
