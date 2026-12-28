@@ -1,7 +1,7 @@
 # Blue Team Labs
 
 ![Foco](https://img.shields.io/badge/foco-SOC%20%7C%20DFIR-0a66c2?style=for-the-badge)
-![Labs](https://img.shields.io/badge/labs-10-blue?style=for-the-badge)
+![Labs](https://img.shields.io/badge/labs-11-blue?style=for-the-badge)
 
 Writeups de investigação defensiva: análise de PCAP, logs do Windows, Sysmon, Active Directory e regras de detecção. Cada writeup registra o raciocínio completo, incluindo as tentativas erradas e como foram corrigidas, e termina com a frase de detecção e as mitigações.
 
@@ -14,6 +14,7 @@ Todos os labs são de plataformas de treino (CyberDefenders, Hack The Box Sherlo
 | Lab | Tema | Writeup |
 |---|---|---|
 | Wazuh_Brute_Force | SIEM / Wazuh + Sysmon / Triagem de alertas | [📄 Ver writeup](Home-Lab/1.Wazuh_Brute_Force.md) |
+| Wazuh_Regra_60204 | SIEM / Correlação de falhas de logon | [📄 Ver writeup](Home-Lab/2.Wazuh_Regra_60204.md) |
 
 ## CyberDefenders
 
@@ -42,6 +43,7 @@ Todos os labs são de plataformas de treino (CyberDefenders, Hack The Box Sherlo
 blue-team-labs/
 ├── Home-Lab/
 │   ├── 1.Wazuh_Brute_Force.md
+│   ├── 2.Wazuh_Regra_60204.md
 │   └── images/
 ├── CyberDefenders/
 │   ├── 1.Web_Investigation.md
