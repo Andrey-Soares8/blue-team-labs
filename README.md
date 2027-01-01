@@ -1,11 +1,11 @@
 # Blue Team Labs
 
 ![Foco](https://img.shields.io/badge/foco-SOC%20%7C%20DFIR-0a66c2?style=for-the-badge)
-![Labs](https://img.shields.io/badge/labs-12-blue?style=for-the-badge)
+![Labs](https://img.shields.io/badge/labs-13-blue?style=for-the-badge)
 
 Writeups de investigação defensiva: análise de PCAP, logs do Windows, Sysmon, Active Directory e regras de detecção. Cada writeup registra o raciocínio completo, incluindo as tentativas erradas e como foram corrigidas, e termina com a frase de detecção e as mitigações.
 
-Todos os labs são de plataformas de treino (CyberDefenders, Hack The Box Sherlocks) ou do meu home lab, sempre em ambiente autorizado.
+Todos os labs são de plataformas de treino (LetsDefend, CyberDefenders, Hack The Box Sherlocks) ou do meu home lab, sempre em ambiente autorizado.
 
 ---
 
@@ -16,6 +16,12 @@ Todos os labs são de plataformas de treino (CyberDefenders, Hack The Box Sherlo
 | Wazuh_Brute_Force | SIEM / Wazuh + Sysmon / Triagem de alertas | [📄 Ver writeup](Home-Lab/1.Wazuh_Brute_Force.md) |
 | Wazuh_Regra_60204 | SIEM / Correlação de falhas de logon | [📄 Ver writeup](Home-Lab/2.Wazuh_Regra_60204.md) |
 | Wazuh_Regra_Falhas_e_Sucesso | SIEM / Regra de correlação própria | [📄 Ver writeup](Home-Lab/3.Wazuh_Regra_Falhas_e_Sucesso.md) |
+
+## LetsDefend
+
+| Alerta | Dificuldade | Tema | Writeup |
+|---|---|---|---|
+| SOC338_Lumma_ClickFix | Medium | Triagem de alerta / Phishing / ClickFix com mshta | [📄 Ver writeup](LetsDefend/1.SOC338_Lumma_ClickFix.md) |
 
 ## CyberDefenders
 
@@ -47,6 +53,9 @@ blue-team-labs/
 │   ├── 2.Wazuh_Regra_60204.md
 │   ├── 3.Wazuh_Regra_Falhas_e_Sucesso.md
 │   └── images/
+├── LetsDefend/
+│   ├── 1.SOC338_Lumma_ClickFix.md
+│   └── images/
 ├── CyberDefenders/
 │   ├── 1.Web_Investigation.md
 │   └── images/
@@ -68,7 +77,7 @@ Sinopse → Como o ataque funciona → Investigação pergunta a pergunta → Re
 
 ## Ferramentas
 
-Wazuh • Wireshark • Sysmon • Event Viewer • Sigma • Registry Explorer • CyberChef
+Wazuh • Wireshark • Sysmon • Event Viewer • Sigma • Registry Explorer • CyberChef • VirusTotal
 
 ---
 
